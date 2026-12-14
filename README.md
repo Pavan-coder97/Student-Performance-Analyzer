@@ -19,6 +19,7 @@ A beginner-level data analysis project built using Python, Pandas and Matplotlib
 - Jupyter Notebook
 
 ## Visualizations
+![Student Performance Dashboard](images/student_performance_dashboard.png)
 The project includes:
 1. Subject-wise average marks.
 2. Student performance distribution.
